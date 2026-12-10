@@ -8,5 +8,5 @@ In diesem Ordner werden Projektbilder, Schaltpläne sowie die Datenblätter der 
 - **WS2812B / NeoPixel** (`WS2812B-Datasheet.pdf`) – Adressierbare RGB-LEDs (5050-Bauform, 24-Bit GRB, 4,5–5,5 V)
 
 ## Projektfotos & Schaltplan
-- `Bild 1.jpg`, `Bild 2.jpg` – Fotos vom Aufbau bzw. Prototypen
-- Schaltplan / Aufbau – wird ergänzt, sobald die finale Zeichnung vorliegt
+- `Bild 1.jpg`, `Bild 2.jpg` - Bilder vom Joy-Pi Advanced
+- `schaltplan.png` - Foto vom Aufbau/ Schaltplan
