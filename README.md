@@ -58,10 +58,18 @@ Zur schnellen Statuserkennung am Serverschrank nutzt das System eine 8×8 NeoPix
 ---
 
 ## Aufbau der Schaltung
-in bearbeitung
+
+Die Gesamtschaltung ist auf dem **Joy-Pi Advanced**-Experimentierboard rund um den **ESP32** aufgebaut. Alle Komponenten nutzen eine gemeinsame Masse (**GND**) und werden über die geregelten **3,3-V-** bzw. **5-V-Versorgungsleitungen** des Boards betrieben:
+
+- **Temperatursensor (DS18B20):** Über den 1-Wire-Datenbus an **GPIO 16** angeschlossen (inkl. 4,7-kΩ-Pull-up-Widerstand zwischen Datenleitung und 3,3 V).
+- **OLED-Display (SSD1306):** Über die I²C-Schnittstelle mit **SDA (GPIO 21)** und **SCL (GPIO 22)** verbunden (Adresse `0x3C`, Versorgung mit 3,3 V).
+- **Lüftersteuerung:** Das Steuersignal liegt an **GPIO 14** und schaltet den Lüfter über die Treiberstufe des Joy-Pi Advanced.
+- **8×8 RGB-LED-Matrix (WS2812B):** Die Datenleitung (`DIN`) ist mit **GPIO 17** verbunden; die Spannungsversorgung erfolgt über 5 V und GND.
+- **Aktiver Buzzer:** Wird direkt über **GPIO 13** und **GND** angesteuert.
 
 ## Schaltplan
-in bearbeitung
+
+![Schaltplan des Temperaturmanagementsystems](docs/schaltplan.png)
 
 ---
 
